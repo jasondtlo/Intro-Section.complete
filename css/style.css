@@ -316,6 +316,7 @@ body {
     }
     .imgmobile img {
         width: 100%;
+        margin: auto;
     }
     .snapmobile h2{
         /* display: flex; */
